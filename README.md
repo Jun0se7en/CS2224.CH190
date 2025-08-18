@@ -2,7 +2,7 @@
 ## **Giới thiệu môn học**
 ### **Tên môn học:** Tìm kiếm thông tin thị giác
 ### **Niên khoá:** 2025-2026
-### **Giảng viên hướng dẫn:** TS. Ngô Đức Thành - <a href="thanhdt@uit.edu.vn">thanhdt@uit.edu.vn</a>
+### **Giảng viên hướng dẫn:** TS. Ngô Đức Thành - <a href="thanhnd@uit.edu.vn">thanhnd@uit.edu.vn</a>
 ## **Thành viên nhóm**
 <table>
   <tr>
